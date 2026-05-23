@@ -1,0 +1,17 @@
+[package]
+name = "proxy1-market-data-fabric"
+version = "0.1.0"
+edition = "2021"
+description = "High-throughput, fire-and-forget market data fan-out proxy using XSUB/XPUB pattern"
+build = "build.rs"
+
+[[bin]]
+name = "proxy1-market-data-fabric"
+path = "src/main.rs"
+
+[dependencies]
+zmq = "0.10"
+tokio = { version = "1", features = ["full", "signal"] }
+
+[dev-dependencies]
+zmq = "0.10"
